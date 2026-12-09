@@ -1,10 +1,14 @@
 <div align="center">
-
-<div align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1e3a8a,100:0284c7&height=220§ion=header&text=Kevin%20Mendes&fontSize=55&fontColor=ffffff&fontAlignY=36&desc=Desenvolvedor%20Full-Stack&descSize=14&descAlignY=66" alt="Cabeçalho Kevin Mendes" />
-</div>
 
-*Foco em lógica de programação, estruturas de dados, arquitetura limpa e desenvolvimento de soluções práticas.*
+  <p>
+    <img src="https://img.shields.io/badge/Idioma-Portugu%C3%AAs-0284c7?style=flat-square" alt="Português (Ativo)" />
+    <a href="https://github.com/kevmendess/kevmendess/blob/main/README.en.md">
+      <img src="https://img.shields.io/badge/Language-English-1f2937?style=flat-square" alt="Switch to English" />
+    </a>
+  </p>
+
+  <p><em>Foco em lógica de programação, estruturas de dados, arquitetura limpa e desenvolvimento de soluções práticas.</em></p>
 
   <a href="https://www.linkedin.com/in/kevinmendes765" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
@@ -17,7 +21,6 @@
   <a href="mailto:kevinmendes765@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-      
 </div>
 
 ---
@@ -63,9 +66,10 @@ Sou graduando em **Engenharia de Software pela Universidade Federal do Ceará (U
 | Projeto | Descrição | Tecnologias | Links |
 | :--- | :--- | :--- | :---: |
 | **🍽️ Cardápio Fácil RU** | Bot automatizado que realiza web scraping do cardápio diário do Restaurante Universitário da UFC e publica automaticamente no Telegram via cron jobs. | `Python` `BeautifulSoup` `Telegram API` `GitHub Actions` | [Repositório](https://github.com/kevmendess/Cardapio_Facil-RU) |
-| **🔤 PlaySílabas** | Aplicação web educacional interativa para alfabetização com desafios de formação de sílabas, pistas sonoras e feedback visual dinâmico. | `ReactJS` `JavaScript` `CSS3` `UI/UX` | [Repositório](https://github.com/kevmendess/PlaySilabas) |
-| **📋 GenNOVA** | Sistema desktop de gerenciamento de requisitos de software estruturado sob os princípios de **Clean Architecture**. | `Java` `Java Swing` `Clean Architecture` | [Repositório](https://github.com/kevmendess/GenNova) |
+| **🔤 PlaySílabas** | Aplicação web educacional interativa para alfabetização com desafios de formação de sílabas, pistas sonoras e feedback visual dinâmico. | `ReactJS` `JavaScript` `CSS3` `UI/UX` | [Repositório](https://github.com/kevmendess/playsilabas) |
+| **📋 GenNOVA** | Sistema desktop de gerenciamento de requisitos de software estruturado sob os princípios de **Clean Architecture**. | `Java` `Java Swing` `Clean Architecture` | [Repositório](https://github.com/kevmendess/GenNOVA) |
 | **🤖 WhatsApp Automation Tool** | Script de automação com persistência de sessão e logs de erro em CSV para coleta automatizada de documentos de mais de 400 participantes. | `Python` `Selenium` `openpyxl` `Pandas` | [Repositório](https://github.com/kevmendess/WhatsApp-Automation-Tool) |
+
 ---
 
 ## Estatísticas do GitHub

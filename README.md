@@ -29,7 +29,7 @@
 
 Sou graduando em **Engenharia de Software pela Universidade Federal do Ceará (UFC — Campus Russas)** e Técnico em Informática pelo **IFPI**, apaixonado por transformar problemas complexos em software funcional, bem estruturado e de fácil manutenção.
 
-- 🔭 **Atualmente desenvolvendo:** **PlaySílabas**, uma aplicação web interativa em React voltada para alfabetização, e aprimorando aplicações orientadas a objetos e arquitetura limpa.
+- 🔭 **Atualmente desenvolvendo:** **Meu Portfólio**, uma aplicação web responsiva em React e Vite para centralizar meus projetos full-stack, automações e experiências em Engenharia de Software.
 - 🧠 **Foco técnico:** Base sólida em **Lógica de Programação, Algoritmos, Estruturas de Dados, Engenharia de Requisitos** e desenvolvimento Full-Stack.
 - 🌱 **Estudando no momento:** Ecossistema moderno de **ReactJS & TypeScript**, bancos de dados em containers (**Docker**) e boas práticas de arquitetura de software.
 

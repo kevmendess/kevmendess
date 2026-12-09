@@ -7,7 +7,7 @@
 *Focado em lógica de programação, estruturas de dados, arquitetura limpa e desenvolvimento de soluções práticas.*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kevinmendes765)
-[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio_KMendes-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://SEU-PORTFOLIO.vercel.app)
+<!-- [![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio_KMendes-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://SEU-PORTFOLIO.vercel.app) -->
 [![Gmail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kevinmendes765@gmail.com)
 
 </div>

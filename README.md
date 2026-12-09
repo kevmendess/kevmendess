@@ -31,8 +31,7 @@ Sou graduando em **Engenharia de Software pela Universidade Federal do Ceará (U
 
 - 🔭 **Atualmente desenvolvendo:** **Meu Portfólio**, uma aplicação web responsiva em React e Vite para centralizar meus projetos full-stack, automações e experiências em Engenharia de Software.
 - 🧠 **Foco técnico:** Base sólida em **Lógica de Programação, Algoritmos, Estruturas de Dados, Engenharia de Requisitos** e desenvolvimento Full-Stack.
-- 🌱 **Estudando no momento:** Ecossistema moderno de **ReactJS & TypeScript**, bancos de dados em containers (**Docker**) e boas práticas de arquitetura de software.
-
+- 🌱 **Estudando no momento:** Ecossistema moderno de **ReactJS & TypeScript**, desenvolvimento de **APIs REST**, bancos de dados em containers (**Docker**) e boas práticas de arquitetura de software.
 ---
 
 ## Stack Tecnológica & Skills

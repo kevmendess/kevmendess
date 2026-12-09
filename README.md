@@ -1,20 +1,28 @@
 <div align="center">
 
-# Olá, eu sou o Kevin Mendes! 👋
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1e3a8a,100:0284c7&height=220§ion=header&text=Kevin%20Mendes&fontSize=55&fontColor=ffffff&fontAlignY=36&desc=Desenvolvedor%20Full-Stack&descSize=14&descAlignY=66" alt="Cabeçalho Kevin Mendes" />
+</div>
 
-**Estudante de Engenharia de Software @ UFC | Desenvolvedor Full-Stack & Entusiasta de Tecnologia**
+*Foco em lógica de programação, estruturas de dados, arquitetura limpa e desenvolvimento de soluções práticas.*
 
-*Focado em lógica de programação, estruturas de dados, arquitetura limpa e desenvolvimento de soluções práticas.*
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kevinmendes765)
-<!-- [![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio_KMendes-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://SEU-PORTFOLIO.vercel.app) -->
-[![Gmail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kevinmendes765@gmail.com)
-
+  <a href="https://www.linkedin.com/in/kevinmendes765" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <!--
+  <a href="https://SEU-PORTFOLIO.vercel.app" target="_blank">
+    <img src="https://img.shields.io/badge/Portf%C3%B3lio_KMendes-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio" />
+  </a>
+  -->
+  <a href="mailto:kevinmendes765@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+      
 </div>
 
 ---
 
-## 👨‍💻 Sobre Mim
+## Sobre Mim
 
 Sou graduando em **Engenharia de Software pela Universidade Federal do Ceará (UFC — Campus Russas)** e Técnico em Informática pelo **IFPI**, apaixonado por transformar problemas complexos em software funcional, bem estruturado e de fácil manutenção.
 
@@ -24,7 +32,7 @@ Sou graduando em **Engenharia de Software pela Universidade Federal do Ceará (U
 
 ---
 
-## 🚀 Stack Tecnológica & Skills
+## Stack Tecnológica & Skills
 
 ### 💻 Linguagens de Programação
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -50,7 +58,7 @@ Sou graduando em **Engenharia de Software pela Universidade Federal do Ceará (U
 
 ---
 
-## 📌 Projetos em Destaque
+## Projetos em Destaque
 
 | Projeto | Descrição | Tecnologias | Links |
 | :--- | :--- | :--- | :---: |
@@ -60,7 +68,7 @@ Sou graduando em **Engenharia de Software pela Universidade Federal do Ceará (U
 | **🤖 WhatsApp Automation Tool** | Script de automação com persistência de sessão e logs de erro em CSV para coleta automatizada de documentos de mais de 400 participantes. | `Python` `Selenium` `openpyxl` `Pandas` | [Repositório](https://github.com/kevmendess/WhatsApp-Automation-Tool) |
 ---
 
-## ⚙️ Estatísticas do GitHub
+## Estatísticas do GitHub
 
 <div align="center">
   <img height="175em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=kevmendess&theme=tokyonight" alt="Estatísticas do GitHub de Kevin Mendes" />
@@ -75,7 +83,7 @@ Sou graduando em **Engenharia de Software pela Universidade Federal do Ceará (U
 
 ---
 
-## 🤝 Vamos nos conectar?
+## Vamos nos conectar?
 
 Estou aberto a oportunidades de **estágio em Engenharia de Software / Desenvolvimento** (remoto) e colaborações em projetos open-source. Sinta-se à vontade para entrar em contato!
 

@@ -64,7 +64,7 @@ Sou graduando em **Engenharia de Software pela Universidade Federal do Ceará (U
 | :--- | :--- | :--- | :---: |
 | **🍽️ Cardápio Fácil RU** | Bot automatizado que realiza web scraping do cardápio diário do Restaurante Universitário da UFC e publica automaticamente no Telegram via cron jobs. | `Python` `BeautifulSoup` `Telegram API` `GitHub Actions` | [Repositório](https://github.com/kevmendess/Cardapio_Facil-RU) |
 | **🔤 PlaySílabas** | Aplicação web educacional interativa para alfabetização com desafios de formação de sílabas, pistas sonoras e feedback visual dinâmico. | `ReactJS` `JavaScript` `CSS3` `UI/UX` | [Repositório](https://github.com/kevmendess/PlaySilabas) |
-| **📋 GerenciaReq (GenNOVA)** | Sistema desktop de gerenciamento de requisitos de software estruturado sob os princípios de **Clean Architecture**. | `Java` `Java Swing` `Clean Architecture` | [Repositório](https://github.com/kevmendess/Java_POO) |
+| **📋 GenNOVA** | Sistema desktop de gerenciamento de requisitos de software estruturado sob os princípios de **Clean Architecture**. | `Java` `Java Swing` `Clean Architecture` | [Repositório](https://github.com/kevmendess/GenNova) |
 | **🤖 WhatsApp Automation Tool** | Script de automação com persistência de sessão e logs de erro em CSV para coleta automatizada de documentos de mais de 400 participantes. | `Python` `Selenium` `openpyxl` `Pandas` | [Repositório](https://github.com/kevmendess/WhatsApp-Automation-Tool) |
 ---
 

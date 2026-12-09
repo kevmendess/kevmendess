@@ -29,10 +29,9 @@
 
 I am an undergraduate **Software Engineering student at the Federal University of Ceará (UFC — Russas Campus)** and an IT Technician graduated from **IFPI**, passionate about turning complex problems into functional, well-structured, and maintainable software.
 
-- 🔭 **Currently building:** **PlaySílabas**, an interactive React educational web app for early literacy, while refining object-oriented applications and clean architecture practices.
+- 🔭 **Currently building:** **My Portfolio**, a responsive web application built with React and Vite to showcase my full-stack projects, automation tools, and Software Engineering journey.
 - 🧠 **Technical focus:** Strong foundation in **Programming Logic, Algorithms, Data Structures, Requirements Engineering**, and Full-Stack development.
-- 🌱 **Currently learning:** Modern **ReactJS & TypeScript** ecosystem, containerized databases (**Docker**), and software architecture best practices.
-
+- 🌱 **Currently learning:** Modern **ReactJS & TypeScript** ecosystem, **RESTful API** development, containerized databases (**Docker**), and software architecture best practices.
 ---
 
 ## Tech Stack & Skills
